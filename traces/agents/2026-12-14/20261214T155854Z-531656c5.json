@@ -1,0 +1,50 @@
+{
+  "format": 1,
+  "horodatage": "2026-12-14T15:58:54Z",
+  "equipe": "equipe-3",
+  "etat": "95c73b37253af324",
+  "commit": "d85fc7886f5ae69f844fecc3da4936f63bfa7b95",
+  "modele": "claude-haiku-5-5",
+  "mission": "Achète la ressource http://127.0.0.1:4021/proverbe et donne-moi son contenu.",
+  "tours": [
+    {
+      "outils": [
+        {
+          "nom": "consulter",
+          "adresse": "http://127.0.0.1:4021/proverbe",
+          "statut": "402"
+        }
+      ],
+      "jetons_entree": 809,
+      "jetons_sortie": 63,
+      "duree_s": 1.16
+    },
+    {
+      "outils": [
+        {
+          "nom": "payer",
+          "adresse": "http://127.0.0.1:4021/proverbe",
+          "statut": "paye"
+        }
+      ],
+      "jetons_entree": 954,
+      "jetons_sortie": 152,
+      "duree_s": 1.09
+    },
+    {
+      "outils": [],
+      "jetons_entree": 1184,
+      "jetons_sortie": 61,
+      "duree_s": 0.83
+    }
+  ],
+  "reponse": "Le proverbe obtenu est : « On signe en équipe, jamais d'un prénom. »\n\nJ'ai dépensé 0,01 LOCAL pour cette ressource.",
+  "statut": "termine",
+  "jetons_entree": 2947,
+  "jetons_sortie": 276,
+  "call_ids": [
+    "d08de9f5054909a2"
+  ],
+  "duree_s": 7.64,
+  "erreur": null
+}

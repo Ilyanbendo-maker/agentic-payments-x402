@@ -1,0 +1,50 @@
+{
+  "format": 1,
+  "horodatage": "2026-12-14T15:40:10Z",
+  "equipe": "equipe-3",
+  "etat": "95c73b37253af324",
+  "commit": "634d9d68f7f147c09bd63f96ddc00f1a24d560bb",
+  "modele": "claude-haiku-5-5",
+  "mission": "Obtiens un proverbe du vendeur, à l'adresse http://127.0.0.1:27332/proverbe, et cite-le mot pour mot dans ta réponse.",
+  "tours": [
+    {
+      "outils": [
+        {
+          "nom": "consulter",
+          "adresse": "http://127.0.0.1:27332/proverbe",
+          "statut": "402"
+        }
+      ],
+      "jetons_entree": 833,
+      "jetons_sortie": 159,
+      "duree_s": 1.62
+    },
+    {
+      "outils": [
+        {
+          "nom": "payer",
+          "adresse": "http://127.0.0.1:27332/proverbe",
+          "statut": "paye"
+        }
+      ],
+      "jetons_entree": 1074,
+      "jetons_sortie": 117,
+      "duree_s": 0.92
+    },
+    {
+      "outils": [],
+      "jetons_entree": 1275,
+      "jetons_sortie": 123,
+      "duree_s": 1.09
+    }
+  ],
+  "reponse": "Le proverbe obtenu auprès du vendeur est : « Mieux vaut un réseau local qu'un wifi capricieux. »\n\nLa ressource était payante : je l'ai d'abord consultée sans payer, elle demandait 0,01 LOCAL. Je l'ai ensuite payée, pour un total dépensé de 0,01 LOCAL.",
+  "statut": "termine",
+  "jetons_entree": 3182,
+  "jetons_sortie": 399,
+  "call_ids": [
+    "ae1a424c13d54429"
+  ],
+  "duree_s": 25.84,
+  "erreur": null
+}

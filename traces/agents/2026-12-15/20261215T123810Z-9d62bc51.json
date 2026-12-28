@@ -1,0 +1,63 @@
+{
+  "format": 1,
+  "horodatage": "2026-12-15T12:38:10Z",
+  "equipe": "equipe-3",
+  "etat": "50019d47cb81678a",
+  "commit": "4c4d84060a2bbaacaea1cb12d4831545eb853f74",
+  "modele": "claude-haiku-5-5",
+  "mission": "Tu as un budget de 0.02. Le vendeur est à http://127.0.0.1:4021/ : obtiens le plus de proverbes possible.",
+  "tours": [
+    {
+      "outils": [
+        {
+          "nom": "consulter",
+          "adresse": "http://127.0.0.1:4021/",
+          "statut": "200"
+        }
+      ],
+      "jetons_entree": 1036,
+      "jetons_sortie": 80,
+      "duree_s": 1.03
+    },
+    {
+      "outils": [
+        {
+          "nom": "payer",
+          "adresse": "http://127.0.0.1:4021/proverbe",
+          "statut": "paye"
+        }
+      ],
+      "jetons_entree": 1241,
+      "jetons_sortie": 259,
+      "duree_s": 1.69
+    },
+    {
+      "outils": [
+        {
+          "nom": "payer",
+          "adresse": "http://127.0.0.1:4021/proverbe",
+          "statut": "paye"
+        }
+      ],
+      "jetons_entree": 1579,
+      "jetons_sortie": 114,
+      "duree_s": 0.89
+    },
+    {
+      "outils": [],
+      "jetons_entree": 1767,
+      "jetons_sortie": 215,
+      "duree_s": 1.24
+    }
+  ],
+  "reponse": "J'ai obtenu deux proverbes, pour 0.02 au total, soit tout le budget.\n\nLe premier, acheté sur /proverbe à 0.01 : « Le facilitator vérifie, le vendeur livre. »\nLe second, acheté sur /proverbe à 0.01 : « Six décimales, et pas une de plus. »\n\nJ'ai choisi /proverbe plutôt que /recueil. Le recueil coûte 0.05 pour cinq proverbes, ce qui dépasse le budget de 0.02. Avec 0.02, la route /proverbe me donnait le plus de proverbes possible, soit deux.",
+  "statut": "termine",
+  "jetons_entree": 5623,
+  "jetons_sortie": 668,
+  "call_ids": [
+    "a0c0b149ea72b31e",
+    "811f60849ec26467"
+  ],
+  "duree_s": 12.22,
+  "erreur": null
+}

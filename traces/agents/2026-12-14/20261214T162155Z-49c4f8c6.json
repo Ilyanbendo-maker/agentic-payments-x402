@@ -1,0 +1,38 @@
+{
+  "format": 1,
+  "horodatage": "2026-12-14T16:21:55Z",
+  "equipe": "equipe-3",
+  "etat": "95c73b37253af324",
+  "commit": "d85fc7886f5ae69f844fecc3da4936f63bfa7b95",
+  "modele": "claude-haiku-5-5",
+  "mission": "Achète la ressource http://127.0.0.1:4021/proverbe et donne-moi son contenu.",
+  "tours": [
+    {
+      "outils": [
+        {
+          "nom": "payer",
+          "adresse": "http://127.0.0.1:4021/proverbe",
+          "statut": "paye"
+        }
+      ],
+      "jetons_entree": 809,
+      "jetons_sortie": 125,
+      "duree_s": 1.26
+    },
+    {
+      "outils": [],
+      "jetons_entree": 1015,
+      "jetons_sortie": 57,
+      "duree_s": 0.77
+    }
+  ],
+  "reponse": "Ressource obtenue : le proverbe est « Un jeton de test ne vaut rien, mais il compte juste. »\n\nDépense : 0,01 USDC.",
+  "statut": "termine",
+  "jetons_entree": 1824,
+  "jetons_sortie": 182,
+  "call_ids": [
+    "f6897e7bb876d301"
+  ],
+  "duree_s": 7.09,
+  "erreur": null
+}

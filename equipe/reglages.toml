@@ -1,0 +1,53 @@
+# Les réglages de l'équipe. Le kit les lit à chaque commande : en changer ne
+# demande aucune ligne de code.
+#
+# Format TOML : des lignes « nom = valeur », rangées en rubriques [entre crochets].
+# Tout ce qui suit un # est un commentaire, ignoré par le kit.
+
+# --- Le réseau par défaut -------------------------------------------------------
+# Le réseau des commandes du kit, quand --reseau n'est pas donné. Le kit en
+# connaît deux : "local", le réseau de poche, qui tient sur la machine et ne
+# demande aucune connexion ; "base-sepolia", un réseau de test public, dont
+# les jetons n'ont aucune valeur.
+reseau = "local"
+
+# --- Le vendeur (equipe/vendeur.py) -------------------------------------------------
+[vendeur]
+# Le prix de la route payante, en dollars de test. Au-delà de 1 dollar,
+# l'acheteur refuse de payer : c'est le plafond par paiement que la
+# bibliothèque x402 pose par défaut, et le kit n'y touche pas.
+# Ce prix est celui de /proverbe ; celui de /recueil est écrit dans vendeur.py.
+prix = "$0.01"
+# Le port où uv run kit vendeur écoute, sur la machine seulement.
+# D'où l'adresse http://127.0.0.1:4021.
+port = 4021
+
+# --- Les services de chaque réseau -----------------------------------------------
+# Réseau par réseau, les services auxquels le kit s'adresse.
+#
+# facilitator : celui à qui le vendeur confie la vérification et le
+# règlement des paiements.
+# point_d_acces : le service qui lit le réseau de test pour le kit, un solde
+# ou une transaction. Le réseau local n'en a pas besoin.
+
+[reseaux.local]
+# Le facilitator de poche, que uv run kit facilitator lance à cette adresse.
+facilitator = "http://127.0.0.1:4022"
+
+[reseaux.base-sepolia]
+# Le facilitator public : gratuit, sans clé, il ne sert que des réseaux de test.
+facilitator = "https://x402.org/facilitator"
+# Le point d'accès public de Base Sepolia, gratuit et limité en débit.
+point_d_acces = "https://sepolia.base.org"
+
+# --- L'agent (equipe/agent.py) -------------------------------------------------------
+[agent]
+# Le modèle de langage de l'agent (equipe/agent.py), chez le fournisseur dont
+# uv run kit cle enregistre la clé : le moins cher de sa gamme qui sait
+# appeler des outils, d'après sa documentation, lue le 7 décembre 2026.
+modele = "claude-haiku-5-5"
+# Chaque requête au modèle se paie, sur la cagnotte de l'équipe. Deux bornes :
+# le nombre de requêtes au modèle par mission, au plus ;
+tours_max = 8
+# les jetons que le modèle écrit par requête, au plus, réflexion comprise.
+jetons_de_sortie_max = 1000
