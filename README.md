@@ -1,6 +1,6 @@
 # Un agent IA qui paie seul, avec le protocole x402
 
-Projet « Agentic Payments » de l'EFREI, du 14 au 18 décembre 2026, réalisé en équipe. Un agent IA reçoit une mission, lit le catalogue d'un vendeur web, choisit quoi acheter et paie lui-même en USDC de test, avec le protocole x402. Tout tourne sur un réseau local ou sur Base Sepolia, un réseau de test public. Aucun argent réel ne circule.
+Projet « Agentic Payments » de l'EFREI, du 14 au 18 décembre 2026. Un agent IA reçoit une mission, lit le catalogue d'un vendeur web, choisit quoi acheter et paie lui-même en USDC de test, avec le protocole x402. Tout tourne sur un réseau local ou sur Base Sepolia, un réseau de test public. Aucun argent réel ne circule.
 
 Ce dépôt rassemble ma part du travail. Le kit de départ (ligne de commande, facilitator local, traces) vient des organisateurs et il est public : [sprint-dojo/efrei-lxp-2026-12-agentic-payments-kit](https://github.com/sprint-dojo/efrei-lxp-2026-12-agentic-payments-kit).
 
