@@ -16,7 +16,7 @@ L'agent tourne sur claude-haiku-5-5 avec 2 outils. `consulter` regarde une resso
 
 ## Premier paiement, puis Base Sepolia
 
-Lundi à 14 h 20, j'ai fait mon premier paiement sur le réseau local, qui tourne sur la machine. À 17 h 22, avec le même code, notre agent a acheté un proverbe pour 0,01 USDC sur Base Sepolia : [la transaction sur Basescan](https://sepolia.basescan.org/tx/0xbac962d684baf923514930588686860926bfba183660eb456d3a01b603652828). Les traces de ces paiements sont dans [`traces/`](traces/).
+Lundi à 14 h 20, j'ai fait mon premier paiement sur le réseau local, qui tourne sur la machine. À 17 h 22, avec le même code, notre agent a acheté un proverbe (le produit du vendeur) pour 0,01 USDC sur Base Sepolia : [la transaction sur Basescan](https://sepolia.basescan.org/tx/0xbac962d684baf923514930588686860926bfba183660eb456d3a01b603652828). Les traces de ces paiements sont dans [`traces/`](traces/).
 
 ## Un vendeur à 2 offres, un agent qui compare
 
